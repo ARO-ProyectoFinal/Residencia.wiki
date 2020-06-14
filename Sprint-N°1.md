@@ -9,7 +9,6 @@ Scrums diarios: martes y jueves 18 Hs, con una duración máxima de 30 min.
 # Milestone (Sprint N°1): 
 * Issue # 1 Configurar conexión de la base de datos.
 * Issue # 2 ABM Datos Personales Paciente.
-* Issue # 3 ABM Datos Familiares Paciente.
 
 
 # Scrums diarios
