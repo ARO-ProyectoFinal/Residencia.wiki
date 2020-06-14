@@ -14,5 +14,20 @@ Scrums diarios: martes y jueves 18 Hs, con una duración máxima de 30 min.
 # Scrums diarios
 ## Martes y jueves
 
--Ignacio Ortiz: Se designó a Ignacio como Scrum master para este Sprint. Se encargara de realizar las siguientes preguntas al resto de los integrantes:
+Ignacio Ortiz: Se designó a Ignacio como Scrum master para este Sprint. Se encargara de realizar las siguientes preguntas al resto de los integrantes:
+
 ¿Que hiciste ayer?, ¿Que vas a hacer hoy?, ¿Algo te impide realizar tu tarea?
+
+# Retrospectiva
+###  Bien
+* Se cumplió con los Scrums diarios.
+* Buena comunicación entre los participantes.
+* Uso de herramienta Git Flow.
+
+### Mejorable
+* Mejor utilización del Scrum diario.
+
+### Mejoras Concretas
+* División de Issue por Sprint.
+* Sumar mas reuniones en conjunto.
+
