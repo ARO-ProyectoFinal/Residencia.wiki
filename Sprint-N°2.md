@@ -15,5 +15,15 @@ Scrums diarios: martes y jueves 18hs, con una duración máxima de 30 min.
 ### Martes y Jueves
 
 Ignacio Ortiz: Se designó a Ignacio como Scrum master para este Sprint. Se encargara de realizar las siguientes preguntas al resto de los integrantes:
+## Reunión dia Martes 23/06/2020
+### **¿Que hicimos hasta el momento?:**
 
-¿Que hiciste ayer?, ¿Que vas a hacer hoy?, ¿Algo te impide realizar tu tarea?
+Estamos trabajando con la issue #3 AMB Datos Familiares Paciente, ya completamos la cantidad de atributos necesarios.
+
+### **¿Que planeamos hacer en los próximos días?:**
+
+Reestructurar el proyecto, para ello crearemos paquetes para las clases ya realizadas. Tambien refactorizaremos la clase Pacientes, para crear las clases PacienteMenu y PacienteRepository. 
+
+### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
+
+Encontramos dificultades con test de application, por lo que consultaremos si podemos evitarlos/borrarlos.
