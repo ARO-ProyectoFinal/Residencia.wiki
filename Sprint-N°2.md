@@ -27,3 +27,15 @@ Reestructurar el proyecto, para ello crearemos paquetes para las clases ya reali
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
 
 Encontramos dificultades con test de application, por lo que consultaremos si podemos evitarlos/borrarlos.
+
+## Reunión día Jueves 25/06/2020
+### **¿Que hicimos hasta el momento?:**
+
+Se realizó con todo lo establecido en la reunión anterior.
+
+### **¿Que planeamos hacer en los próximos días?:**
+
+Ordenar los layout para mejorar la visualización del proyecto
+
+### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
+Tuvimos problema con una Query, estaba establecida en la clase PacienteMenu, pero no estaba la referencia en la clase Paciente, corregimos eso y solucionamos el problema
