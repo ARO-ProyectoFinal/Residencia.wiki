@@ -1,8 +1,8 @@
-Reunión de planificación para el día lunes 15/06/2020, 16:00 hs
+Reunión de planificación para el día lunes 22/06/2020, 16:00 hs
 
-Inicio del sprint: 15/06/2020
+Inicio del sprint: 22/06/2020
 
-Fin del sprint: 26/06/2020
+Fin del sprint: 03/07/2020
 
 Scrums diarios: martes y jueves 18hs, con una duración máxima de 30 min.
 
