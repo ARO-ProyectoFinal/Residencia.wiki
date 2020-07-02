@@ -39,3 +39,27 @@ Ordenar los layout para mejorar la visualización del proyecto
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
 Tuvimos problema con una Query, estaba establecida en la clase PacienteMenu, pero no estaba la referencia en la clase Paciente, corregimos eso y solucionamos el problema
+
+## Reunión día Martes 30/06/2020
+### **¿Que hicimos hasta el momento?:**
+
+Revisamos los layout de los proyectos ya realizados (AdeT), discutimos y revisamos su funcionamiento.
+
+### **¿Que planeamos hacer en los próximos días?:**
+
+Debemos finalizar con la issue #3 y #4
+
+### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
+No tuvimos inconvenientes hasta el momento.
+
+## Reunión día Jueves 01/07/2020
+### **¿Que hicimos hasta el momento?:**
+
+No realizamos los propuesto, debido a que debíamos preparar y rendir un parcial.
+
+### **¿Que planeamos hacer en los próximos días?:**
+
+Finalizar con la issue #3 y #4, realizar la revisión del sprint y la retrospectiva.
+
+### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
+No pudimos hacer lo propuesto por cuestión de tiempo.
