@@ -63,3 +63,19 @@ Finalizar con la issue #3 y #4, realizar la revisión del sprint y la retrospect
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
 No pudimos hacer lo propuesto por cuestión de tiempo.
+
+# Revisión
+Completamos las issues establecidas al principio del Sprint. Se comenzó con la issue #3 datos familiares de paciente, con la cual no tuvimos inconvenientes. Continuamos con la issue #4 datos residenciales paciente sin problemas. Encontramos dificultades en la estructura y las modificamos, al hacerlo, tuvimos un error con una Query, la cual fue resuelta. Luego tuvimos problemas con los test, los cuales fueron eliminados. 
+
+# Retrospectiva
+###  Bien
+* Se cumplió con los scrum diarios.
+* Se mejoró la utilización scrum diarios.
+* Análisis de otros proyectos.
+
+### Mejorable
+* Mejorar el tiempo de trabajo de cada integrante.
+
+### Mejoras Concretas
+* Agregar un scrum diario adicional en este periodo de receso.
+* Trabajar en la mejora del layout.
