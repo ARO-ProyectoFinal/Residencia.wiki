@@ -7,7 +7,7 @@ Fin del sprint: 17/07/2020
 Scrums diarios: martes, miércoles y jueves 18 Hs, con una duración máxima de 30 min.
 
 # Milestone (Sprint N°3): 
-* Issue # 5 Configurar conexión de la base de datos.
+* Issue # 5 Datos Médicos Pacientes
 
 
 # Scrums diarios
