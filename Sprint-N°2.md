@@ -18,7 +18,7 @@ Ignacio Ortiz: Se designó a Ignacio como Scrum master para este Sprint. Se enca
 ## Reunión dia Martes 23/06/2020
 ### **¿Que hicimos hasta el momento?:**
 
-Estamos trabajando con la issue #3 AMB Datos Familiares Paciente, ya completamos la cantidad de atributos necesarios.
+Estamos trabajando con la issue #3 ABM Datos Familiares Paciente, ya completamos la cantidad de atributos necesarios.
 
 ### **¿Que planeamos hacer en los próximos días?:**
 
