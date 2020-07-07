@@ -14,6 +14,18 @@ Scrums diarios: martes, miércoles y jueves 18 Hs, con una duración máxima de 
 * Martes, Miércoles y Jueves
 
 ## Reunión día Martes 07/07/2020
+### **¿Que hicimos hasta el momento?:**
+
+Estamos trabajando en la issue #5 ABM Datos Medicos Paciente. 
+
+### **¿Que planeamos hacer en los próximos días?:**
+
+Seguir trabajando en la issue #5. Implementar su clase repositorio su clase menú y su clase concreta.  
+
+### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
+
+Sin inconvenientes mayores. Solo tratar de reestructurar los layout.
+
 
 ## Reunión día Miércoles 08/07/2020
 
