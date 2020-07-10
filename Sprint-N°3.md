@@ -28,8 +28,23 @@ Sin inconvenientes mayores. Solo tratar de reestructurar los layout.
 
 
 ## Reunión día Miércoles 08/07/2020
+### **¿Que hicimos hasta el momento?:**
+Creamos el paquete historia y la clase Historia.
 
-## Reunión día Jueves 07/07/2020
+### **¿Que planeamos hacer en los próximos días?:**
+Crear los enum necesarios para la clase Historia, la clase HistoriaMenu y HistoriaRepository.
+
+### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
+Sin inconvenientes.
+
+## Reunión día Jueves 09/07/2020
+### **¿Que hicimos hasta el momento?:**
+Creamos los enum necesarios para la clase Historia, la clase HistoriaMenu y HistoriaRepository.
+
+### **¿Que planeamos hacer en los próximos días?:**
+Seguir trabajando con las clases Historia
+### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
+Sin inconvenientes.
 
 ## Reunión día Martes 14/07/2020
 
