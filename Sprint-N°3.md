@@ -47,10 +47,34 @@ Seguir trabajando con las clases Historia
 Sin inconvenientes.
 
 ## Reunión día Martes 14/07/2020
+### **¿Que hicimos hasta el momento?:**
+
+
+### **¿Que planeamos hacer en los próximos días?:**
+
+
+### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
+
 
 ## Reunión día Miércoles 15/07/2020
+### **¿Que hicimos hasta el momento?:**
+
+
+### **¿Que planeamos hacer en los próximos días?:**
+
+
+### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
+
 
 ## Reunión día Jueves 16/07/2020
+### **¿Que hicimos hasta el momento?:**
+
+
+### **¿Que planeamos hacer en los próximos días?:**
+
+
+### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
+
 
 # Revisión
 
