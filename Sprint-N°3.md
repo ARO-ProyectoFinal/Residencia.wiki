@@ -43,38 +43,41 @@ Creamos los enum necesarios para la clase Historia, la clase HistoriaMenu y Hist
 
 ### **¿Que planeamos hacer en los próximos días?:**
 Seguir trabajando con las clases Historia
+
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
 Sin inconvenientes.
 
 ## Reunión día Martes 14/07/2020
 ### **¿Que hicimos hasta el momento?:**
-
+Se creo enumerador Selector
 
 ### **¿Que planeamos hacer en los próximos días?:**
-
+Completar las clases HistoriaMenu y HistoriaRepository
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes.
 
 ## Reunión día Miércoles 15/07/2020
 ### **¿Que hicimos hasta el momento?:**
+Se completo las clases HistoriaMenu y HistoriaRepository.
 
 
 ### **¿Que planeamos hacer en los próximos días?:**
-
+Investigar sobre viewModel.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes.
 
 ## Reunión día Jueves 16/07/2020
 ### **¿Que hicimos hasta el momento?:**
-
+Se investiga sobre viewModel.
 
 ### **¿Que planeamos hacer en los próximos días?:**
+Finalizar con la issue #5, realizar la revisión del sprint y la retrospectiva.
 
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+No tuvimos ningún inconveniente hasta el momento.
 
 # Revisión
 
