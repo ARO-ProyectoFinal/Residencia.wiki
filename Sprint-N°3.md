@@ -80,10 +80,18 @@ Finalizar con la issue #5, realizar la revisión del sprint y la retrospectiva.
 No tuvimos ningún inconveniente hasta el momento.
 
 # Revisión
+Completamos la issue establecida en este sprint. Comenzamos con la issue 5 con la cual no tuvimos inconvenientes.
+Encontramos dificultades en las estructuras de los layout y fixture los cuales serán revisados en los proximos sprint.
+ 
 
 # Retrospectiva
 ###  Bien
+* Se cumplió con los scrum diarios.
+* Se cumplió con el agregado de un scrum diario más.
 
 ### Mejorable
+* Mejorar el tiempo de trabajo de cada integrante.
 
 ### Mejoras Concretas
+* Trabajar en la mejora del layout.
+* Trabajar en la mejora de los fixture.
