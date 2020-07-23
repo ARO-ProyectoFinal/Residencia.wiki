@@ -15,26 +15,33 @@ Scrums diarios: martes, miércoles y jueves 18 Hs, con una duración máxima de 
 
 ## Reunión día Martes 21/07/2020
 ### **¿Que hicimos hasta el momento?:**
+Se crean los fixture de HistoriaCreate y HistoriaRecreate.
 
 ### **¿Que planeamos hacer en los próximos días?:**
+Finalizar con los fixture creados.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes.
 
 ## Reunión día Miércoles 22/07/2020
 ### **¿Que hicimos hasta el momento?:**
+No se avanzó en el proyecto debido a que preparábamos un final.
 
 ### **¿Que planeamos hacer en los próximos días?:**
+Mejorar el layout de búsqueda Paciente
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Falta de tiempo.
 
 ## Reunión día Jueves 23/07/2020
 ### **¿Que hicimos hasta el momento?:**
+Se mejoró el layout de búsqueda de Paciente.
 
 ### **¿Que planeamos hacer en los próximos días?:**
+Mejorar el layout de Paciente en general.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
+Sin inconvenientes.
 
 ## Reunión día Martes 28/07/2020
 ### **¿Que hicimos hasta el momento?:**
