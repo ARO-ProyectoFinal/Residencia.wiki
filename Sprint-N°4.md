@@ -45,10 +45,13 @@ Sin inconvenientes.
 
 ## Reunión día Martes 28/07/2020
 ### **¿Que hicimos hasta el momento?:**
+Se estudió el menúbars.layout de otros proyectos. 
 
 ### **¿Que planeamos hacer en los próximos días?:**
+Implementar la mejora del menu layout.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
+Sin inconvenientes.
 
 ## Reunión día Miércoles 29/07/2020
 ### **¿Que hicimos hasta el momento?:**
