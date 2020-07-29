@@ -55,11 +55,13 @@ Sin inconvenientes.
 
 ## Reunión día Miércoles 29/07/2020
 ### **¿Que hicimos hasta el momento?:**
+Se hizo el paquete cognitiva, que contiene la clase Cognitiva, CognitivaMenu y CognitivaRepository
 
 ### **¿Que planeamos hacer en los próximos días?:**
+Completar atributos en la clase Cognitiva
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin invonvenientes.
 
 ## Reunión día Jueves 30/07/2020
 ### **¿Que hicimos hasta el momento?:**
