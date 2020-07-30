@@ -61,15 +61,17 @@ Se hizo el paquete cognitiva, que contiene la clase Cognitiva, CognitivaMenu y C
 Completar atributos en la clase Cognitiva
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-Sin invonvenientes.
+Sin inconvenientes.
 
 ## Reunión día Jueves 30/07/2020
 ### **¿Que hicimos hasta el momento?:**
+Correcciones en layout general en la pestaña paciente
 
 ### **¿Que planeamos hacer en los próximos días?:**
+Finalizar con la issue#6 pautada en el sprint
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes
 
 # Revisión
  
