@@ -1,0 +1,87 @@
+Reunión de planificación para el día lunes 03/08/2020, 18:00 hs
+
+Inicio del sprint: 03/08/2020
+
+Fin del sprint: 14/08/2020
+
+Scrums diarios: martes, miércoles y jueves 18 Hs, con una duración máxima de 30 min.
+
+# Milestone (Sprint N°5): 
+* Issue # 7 ABM Datos ultima visita Medica
+
+
+# Scrums diarios
+* Martes, Miércoles y Jueves
+
+## Reunión día Martes 04/08/2020
+### **¿Que hicimos hasta el momento?:**
+
+
+### **¿Que planeamos hacer en los próximos días?:**
+
+
+### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
+
+
+## Reunión día Miércoles 05/08/2020
+### **¿Que hicimos hasta el momento?:**
+
+
+### **¿Que planeamos hacer en los próximos días?:**
+
+
+### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
+
+
+## Reunión día Jueves 06/08/2020
+### **¿Que hicimos hasta el momento?:**
+
+
+### **¿Que planeamos hacer en los próximos días?:**
+
+
+### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
+
+
+## Reunión día Martes 11/08/2020
+### **¿Que hicimos hasta el momento?:**
+
+
+### **¿Que planeamos hacer en los próximos días?:**
+
+
+### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
+
+
+## Reunión día Miércoles 12/08/2020
+### **¿Que hicimos hasta el momento?:**
+
+
+### **¿Que planeamos hacer en los próximos días?:**
+
+
+### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
+
+
+## Reunión día Jueves 13/08/2020
+### **¿Que hicimos hasta el momento?:**
+
+
+### **¿Que planeamos hacer en los próximos días?:**
+
+
+### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
+
+
+# Revisión
+
+
+# Retrospectiva
+###  Bien
+
+
+### Mejorable
+
+
+### Mejoras Concretas
+
