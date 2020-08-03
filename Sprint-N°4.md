@@ -74,11 +74,16 @@ Finalizar con la issue#6 pautada en el sprint
 Sin inconvenientes
 
 # Revisión
- 
+Completamos la issue establecida en este sprint. Comenzamos con la issue 6 con la cual no tuvimos inconvenientes.
+Pudimos resolver layout y fixture pero igualmente seguiremos trabajando en los próximos sprint con ellos.  
 
 # Retrospectiva
 ###  Bien
+* Se cumplió con los scrum diarios.
+* Se cumplió con los las mejoras de layout y fixture.
 
 ### Mejorable
+* Mejorar el tiempo de trabajo de cada integrante.
 
 ### Mejoras Concretas
+* Trabajar en seguir mejorando layout y fixture.
