@@ -15,13 +15,13 @@ Scrums diarios: martes, miércoles y jueves 18 Hs, con una duración máxima de 
 
 ## Reunión día Martes 04/08/2020
 ### **¿Que hicimos hasta el momento?:**
-
+Analizamos las tareas a desarrollar en el proyecto
 
 ### **¿Que planeamos hacer en los próximos días?:**
-
+Comenzar con la issue #7. Realizar el fixture cognitiva.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes
 
 ## Reunión día Miércoles 05/08/2020
 ### **¿Que hicimos hasta el momento?:**
