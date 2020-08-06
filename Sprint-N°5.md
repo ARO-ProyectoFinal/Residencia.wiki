@@ -25,13 +25,13 @@ Sin inconvenientes
 
 ## Reunión día Miércoles 05/08/2020
 ### **¿Que hicimos hasta el momento?:**
-
+Se reestructuró el paquete que contiene la clase Paciente. Se comenzó con la clase Visita, VisitaMenu y VisitaRepository.
 
 ### **¿Que planeamos hacer en los próximos días?:**
-
+Continuar con lo propuesto en el Sprint, realizar el fixture correspondiente.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes
 
 ## Reunión día Jueves 06/08/2020
 ### **¿Que hicimos hasta el momento?:**
