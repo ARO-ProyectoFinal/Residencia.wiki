@@ -35,13 +35,13 @@ Sin inconvenientes
 
 ## Reunión día Jueves 06/08/2020
 ### **¿Que hicimos hasta el momento?:**
-
+Realizamos los fixture de Cognitiva, Historia y Visita.
 
 ### **¿Que planeamos hacer en los próximos días?:**
-
+Trabajar en el loyout general.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes
 
 ## Reunión día Martes 11/08/2020
 ### **¿Que hicimos hasta el momento?:**
