@@ -45,33 +45,33 @@ Sin inconvenientes
 
 ## Reunión día Martes 11/08/2020
 ### **¿Que hicimos hasta el momento?:**
-
+Continuamos trabajando en la issue #7.
 
 ### **¿Que planeamos hacer en los próximos días?:**
-
+Finalizar la Issue #7 y trabajar en el layout general.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes
 
 ## Reunión día Miércoles 12/08/2020
 ### **¿Que hicimos hasta el momento?:**
-
+No realizamos trabajos sobre la tesis
 
 ### **¿Que planeamos hacer en los próximos días?:**
-
+Finalizar la Issue #7 y trabajar en el layout general.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes
 
 ## Reunión día Jueves 13/08/2020
 ### **¿Que hicimos hasta el momento?:**
-
+Finalizamos la Issue #7
 
 ### **¿Que planeamos hacer en los próximos días?:**
-
+Vamos a realizar la revisión del Sprint.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes
 
 # Revisión
 
