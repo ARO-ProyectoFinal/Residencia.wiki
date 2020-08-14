@@ -74,14 +74,16 @@ Vamos a realizar la revisión del Sprint.
 Sin inconvenientes
 
 # Revisión
-
+Completamos la issue establecida en este sprint. Comenzamos con la issue 7 con la cual no tuvimos inconvenientes. Pudimos reestructurar el proyecto, pero igualmente seguiremos trabajando en los próximos sprint con ellos. Decidimos con el grupo a volver a 2 reuniones semanales (scrum diarios).
 
 # Retrospectiva
 ###  Bien
-
+* Se cumplió con los scrum diarios.
+* Se cumplió con la reestructuración.
 
 ### Mejorable
-
+* Mejorar el tiempo de trabajo de cada integrante.
 
 ### Mejoras Concretas
-
+* Completar la reestructuración.
+* Finalizar con los ABM
