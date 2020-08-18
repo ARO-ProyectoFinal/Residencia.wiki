@@ -15,13 +15,13 @@ Scrums diarios: martes y jueves 18 Hs, con una duración máxima de 30 min.
 
 ## Reunión día Martes 18/08/2020
 ### **¿Que hicimos hasta el momento?:**
-
+Realizamos el paquete Enfermeros, y luego las clases Enfermero, EnfermeroMenu y EnfermeroRepository.
 
 ### **¿Que planeamos hacer en los próximos días?:**
-
+Trabajar en las clases realizadas.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes
 
 ## Reunión día Jueves 20/08/2020
 ### **¿Que hicimos hasta el momento?:**
