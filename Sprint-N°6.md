@@ -21,17 +21,17 @@ Realizamos el paquete Enfermeros, y luego las clases Enfermero, EnfermeroMenu y 
 Trabajar en las clases realizadas.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-Sin inconvenientes
+Sin inconvenientes.
 
 ## Reunión día Jueves 20/08/2020
 ### **¿Que hicimos hasta el momento?:**
-
+Se trabajó en los fixture de las clases Historia, Visita, Cognitiva y Paciente.
 
 ### **¿Que planeamos hacer en los próximos días?:**
-
+Continuar trabajando en la clase Enfermero
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes.
 
 ## Reunión día Martes 25/08/2020
 ### **¿Que hicimos hasta el momento?:**
