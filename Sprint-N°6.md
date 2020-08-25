@@ -35,13 +35,13 @@ Sin inconvenientes.
 
 ## Reunión día Martes 25/08/2020
 ### **¿Que hicimos hasta el momento?:**
-
+Se trabajó en el paquete Enfermero, fixture  y layout faltantes.
 
 ### **¿Que planeamos hacer en los próximos días?:**
-
+Finalizar la Issue establecida en el Sprint, realizar layout faltantes.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes
 
 ## Reunión día Jueves 27/08/2020
 ### **¿Que hicimos hasta el momento?:**
