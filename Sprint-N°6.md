@@ -54,13 +54,15 @@ Terminar con todos los fixtures y layout faltantes.
 Sin inconvenientes
 
 # Revisión
-
+Completamos la issue establecida en este sprint. Comenzamos con la issue 8 con la cual no tuvimos inconvenientes. Logramos hacer todos los layout de los diferentes paquetes pero seguiremos trabajando en ellos.
 
 # Retrospectiva
 ###  Bien
-
+* Se cumplió con los scrum diarios.
+* Se mejoro con el tiempo de trabajo de cada integrante.
 
 ### Mejorable
-
+* Nomenclatura de los commits.
 
 ### Mejoras Concretas
+* Investigación de Relaciones (ViewModel).
