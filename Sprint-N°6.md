@@ -45,13 +45,13 @@ Sin inconvenientes
 
 ## Reunión día Jueves 27/08/2020
 ### **¿Que hicimos hasta el momento?:**
-
+Se finalizo el paquete Enfermero. Se agregan algunos fixture y layout faltantes.
 
 ### **¿Que planeamos hacer en los próximos días?:**
-
+Terminar con todos los fixtures y layout faltantes.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes
 
 # Revisión
 
