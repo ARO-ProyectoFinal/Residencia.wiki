@@ -7,7 +7,7 @@ Fin del sprint: 11/09/2020
 Scrums diarios: martes y jueves 18 Hs, con una duración máxima de 30 min.
 
 # Milestone (Sprint N°7): 
-* Issue # 11 Generar aviso a familiares de provision
+* Issue # 11 Generar aviso a familiares de provisión.
 
 
 # Scrums diarios
@@ -15,13 +15,13 @@ Scrums diarios: martes y jueves 18 Hs, con una duración máxima de 30 min.
 
 ## Reunión día Martes 01/09/2020
 ### **¿Que hicimos hasta el momento?:**
-
+Estamos investigando sobre relaciones.
 
 ### **¿Que planeamos hacer en los próximos días?:**
-
+Seguir investigando.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Hasta el momento no hemos tenido inconvenientes, si surgen dudas consultaremos al profesor.
 
 ## Reunión día Jueves 03/09/2020
 ### **¿Que hicimos hasta el momento?:**
