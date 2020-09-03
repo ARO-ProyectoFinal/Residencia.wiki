@@ -25,13 +25,14 @@ Hasta el momento no hemos tenido inconvenientes, si surgen dudas consultaremos a
 
 ## Reunión día Jueves 03/09/2020
 ### **¿Que hicimos hasta el momento?:**
-
+Se eliminó el paquete cognitiva para reestructurar el proyecto.
+Se eliminó Habitación seleccionada de Clase Paciente.
 
 ### **¿Que planeamos hacer en los próximos días?:**
-
+Investigar relaciones.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+No hay inconvenientes hasta el momento.
 
 ## Reunión día Martes 08/09/2020
 ### **¿Que hicimos hasta el momento?:**
