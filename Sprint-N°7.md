@@ -36,13 +36,13 @@ No hay inconvenientes hasta el momento.
 
 ## Reunión día Martes 08/09/2020
 ### **¿Que hicimos hasta el momento?:**
-
+Se investigo sobre relaciones
 
 ### **¿Que planeamos hacer en los próximos días?:**
-
+Probar implementar las relaciones investigadas
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Falta de tiempo (preparación de final).
 
 ## Reunión día Jueves 10/09/2020
 ### **¿Que hicimos hasta el momento?:**
