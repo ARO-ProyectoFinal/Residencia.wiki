@@ -46,12 +46,13 @@ Falta de tiempo (preparación de final).
 
 ## Reunión día Jueves 10/09/2020
 ### **¿Que hicimos hasta el momento?:**
-
+Se investigo sobre el reporte de avisos según la issue #11.
 
 ### **¿Que planeamos hacer en los próximos días?:**
-
+Implementar esta investigación y realizar el cierre del sprint.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
+No hay inconvenientes hasta el momento.
 
 
 # Revisión
