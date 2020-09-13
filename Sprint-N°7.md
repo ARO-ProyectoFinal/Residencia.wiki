@@ -56,14 +56,16 @@ No hay inconvenientes hasta el momento.
 
 
 # Revisión
-
+Tuvimos problemas para trabajar con la tesis, debido al poco tiempo que nos queda entre semana, por las responsabilidad que tenemos cada uno de los integrantes.
 
 # Retrospectiva
 ###  Bien
-
+* Cumplimos con los scrum diarios.
+* Mejoramos la nomenclatura de los commits
 
 ### Mejorable
-
+*Volver a dedicar el tiempo necesario para trabajar con las tesis
 
 ### Mejoras Concretas
+* Investigación de Relaciones (ViewModel).
 
