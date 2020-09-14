@@ -8,6 +8,7 @@ Scrums diarios: martes y jueves 18 Hs, con una duración máxima de 30 min.
 
 # Milestone (Sprint N°8): 
 * Issue # 11 Generar aviso a familiares de provisión.
+* Issue # 17 Relaciones.
 
 
 # Scrums diarios
