@@ -16,13 +16,13 @@ Scrums diarios: martes y jueves 18 Hs, con una duración máxima de 30 min.
 
 ## Reunión día Martes 15/09/2020
 ### **¿Que hicimos hasta el momento?:**
-
+Analizamos las relaciones entre las clases.
 
 ### **¿Que planeamos hacer en los próximos días?:**
-
+Implementar las relaciones entre las clases.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes.
 
 ## Reunión día Jueves 17/09/2020
 ### **¿Que hicimos hasta el momento?:**
