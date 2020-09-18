@@ -26,13 +26,15 @@ Sin inconvenientes.
 
 ## Reunión día Jueves 17/09/2020
 ### **¿Que hicimos hasta el momento?:**
-
+Implementamos las relaciones entre las clases Paciente y DatosFamiliares.
 
 ### **¿Que planeamos hacer en los próximos días?:**
-
+Continuar trabajando en las relaciones del resto de las clases.
+Trabajaremos en la pestaña datoFamiliar.
+Se trabaja en los fixture.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes.
 
 ## Reunión día Martes 22/09/2020
 ### **¿Que hicimos hasta el momento?:**
