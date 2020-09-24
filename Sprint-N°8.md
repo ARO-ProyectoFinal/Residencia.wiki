@@ -38,13 +38,13 @@ Sin inconvenientes.
 
 ## Reunión día Martes 22/09/2020
 ### **¿Que hicimos hasta el momento?:**
-
+Tuvimos que dedicar parte del tiempo en prepararnos para rendir un final.
 
 ### **¿Que planeamos hacer en los próximos días?:**
-
+Continuar con las las relaciones faltantes, fixture y layout.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Falta de tiempo.
 
 ## Reunión día Jueves 24/09/2020
 ### **¿Que hicimos hasta el momento?:**
