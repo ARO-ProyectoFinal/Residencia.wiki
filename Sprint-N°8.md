@@ -48,20 +48,23 @@ Falta de tiempo.
 
 ## Reunión día Jueves 24/09/2020
 ### **¿Que hicimos hasta el momento?:**
-
+Investigamos relaciones faltantes.
 
 ### **¿Que planeamos hacer en los próximos días?:**
-
+Colocar las persistencias y fixture faltantes.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+No hubo inconvenientes en la relación al proyecto, pero no tuvimos el tiempo suficiente.
 
 # Revisión
-
+Se trabajó mas en las investigaciones sobre el proyecto, pero no tuvimos el tiempo suficiente para aplicarlo. Por lo cual analizaremos implementarlo en el próximo sprint.
 
 # Retrospectiva
 ###  Bien
-
+* Cumplimos con los scrum diarios.
+* Se realizaron investigaciones.
 ### Mejorable
-
+* Volver a dedicar el tiempo necesario para trabajar con las tesis.
 ### Mejoras Concretas
+* Investigaciones generales.
+* Ejecutar investigaciones en el código.
