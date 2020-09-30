@@ -15,13 +15,13 @@ Scrums diarios: martes y jueves 18 Hs, con una duración máxima de 30 min.
 
 ## Reunión día Martes 29/09/2020
 ### **¿Que hicimos hasta el momento?:**
-
+Modificamos layout Paciente.
 
 ### **¿Que planeamos hacer en los próximos días?:**
-
+Continuar con las relaciones.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes.
 
 ## Reunión día Jueves 01/10/2020
 ### **¿Que hicimos hasta el momento?:**
