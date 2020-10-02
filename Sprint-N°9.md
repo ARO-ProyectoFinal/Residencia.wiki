@@ -25,13 +25,13 @@ Sin inconvenientes.
 
 ## Reunión día Jueves 01/10/2020
 ### **¿Que hicimos hasta el momento?:**
-
+Se trabajo en las relaciones del proyecto.
 
 ### **¿Que planeamos hacer en los próximos días?:**
-
+Trabajar con persistencias y fixture.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes.
 
 ## Reunión día Martes 06/10/2020
 ### **¿Que hicimos hasta el momento?:**
