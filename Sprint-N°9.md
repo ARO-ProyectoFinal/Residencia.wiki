@@ -35,13 +35,13 @@ Sin inconvenientes.
 
 ## Reunión día Martes 06/10/2020
 ### **¿Que hicimos hasta el momento?:**
-
+Acordamos con el equipo de trabajo realizar una Issue que se llamará Estructura general, en la misma trabajaremos para limpiar el código, y mejorar la consistencia del mismo
 
 ### **¿Que planeamos hacer en los próximos días?:**
-
+Trabajar en los métodos entre las entidades
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes.
 
 ## Reunión día Jueves 08/10/2020
 ### **¿Que hicimos hasta el momento?:**
