@@ -56,18 +56,18 @@ Se planea trabajar en el Paciente.layout
 Sin inconvenientes.
 
 # Revisión
-Se trabajo en las relaciones entre las clases, metodos y se mejoro los layout.
-Pudimos dedicarle mas tiempo que las anteriores semanas y trataremos de seguir asi en los proximos sprints.
+Se trabajo en las relaciones entre las clases, métodos y se mejoro los layout.
+Pudimos dedicarle mas tiempo que las anteriores semanas y trataremos de seguir así en los próximos sprints.
 
 # Retrospectiva
 ###  Bien
 * Cumplimos con los scrum diarios.
-* Se trabajo muy bien en el desarrollo del código en cunjunto.
+* Se trabajo muy bien en el desarrollo del código en conjunto.
 
 ### Mejorable
-* Limpiar el codigo.
+* Limpiar el código.
 * Mejorar la estructura del proyecto.
 
 ### Mejoras Concretas
 * Diseño del layout.
-* Mejorar los metodos.
+* Mejorar los métodos.
