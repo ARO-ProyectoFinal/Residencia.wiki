@@ -45,13 +45,15 @@ Sin inconvenientes.
 
 ## Reunión día Jueves 08/10/2020
 ### **¿Que hicimos hasta el momento?:**
-
-
+Se trabajó en los ABM Datos Personales Pacientes, ABM Datos familiares Pacientes,
+ABM Enfermeros, ABM Datos Ultima Visita Medica, ABM Datos Médicos Pacientes.
+Se trabajó sobre la ISSUE estructura general para limpiar código.
 ### **¿Que planeamos hacer en los próximos días?:**
-
+Se planea trabajar en los métodos delete.
+Se planea trabajar en el Paciente.layout
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes.
 
 # Revisión
 
