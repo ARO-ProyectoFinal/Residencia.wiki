@@ -8,47 +8,47 @@ Scrums diarios: martes y jueves 18 Hs, con una duración máxima de 30 min.
 
 # Milestone (Sprint N°10): 
 * Issue # 18 Estructura General.
-* Issue # 19 Metodos.
+* Issue # 19 Métodos.
 
 
 # Scrums diarios
 * Martes y Jueves
 
 ## Reunión día Martes 13/10/2020
-### **¿Que hicimos hasta el momento?:**
+### **¿Qué hicimos hasta el momento?:**
+Creamos el método para editar paciente.
 
-
-### **¿Que planeamos hacer en los próximos días?:**
-
+### **¿Qué planeamos hacer en los próximos días?:**
+Seguir realizando métodos en las entidades.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes.
 
 ## Reunión día Jueves 15/10/2020
-### **¿Que hicimos hasta el momento?:**
+### **¿Qué hicimos hasta el momento?:**
 
 
-### **¿Que planeamos hacer en los próximos días?:**
+### **¿Qué planeamos hacer en los próximos días?:**
 
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
 
 
 ## Reunión día Martes 20/10/2020
-### **¿Que hicimos hasta el momento?:**
+### **¿Qué hicimos hasta el momento?:**
 
 
-### **¿Que planeamos hacer en los próximos días?:**
+### **¿Qué planeamos hacer en los próximos días?:**
 
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
 
 
 ## Reunión día Jueves 22/10/2020
-### **¿Que hicimos hasta el momento?:**
+### **¿Qué hicimos hasta el momento?:**
 
 
-### **¿Que planeamos hacer en los próximos días?:**
+### **¿Qué planeamos hacer en los próximos días?:**
 
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
