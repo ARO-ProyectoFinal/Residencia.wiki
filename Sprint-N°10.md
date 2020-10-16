@@ -26,13 +26,13 @@ Sin inconvenientes.
 
 ## Reunión día Jueves 15/10/2020
 ### **¿Qué hicimos hasta el momento?:**
-
+Continuamos trabajando en los métodos de las clases.
 
 ### **¿Qué planeamos hacer en los próximos días?:**
-
+Continuar trabajando sobre los métodos faltantes.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes.
 
 ## Reunión día Martes 20/10/2020
 ### **¿Qué hicimos hasta el momento?:**
