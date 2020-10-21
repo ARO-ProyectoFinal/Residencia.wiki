@@ -36,13 +36,13 @@ Sin inconvenientes.
 
 ## Reunión día Martes 20/10/2020
 ### **¿Qué hicimos hasta el momento?:**
-
+Realizamos relaciones entre las entidades Historia y Paciente.
 
 ### **¿Qué planeamos hacer en los próximos días?:**
-
+Finalizar con los métodos update y comenzar con los delete.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes.
 
 ## Reunión día Jueves 22/10/2020
 ### **¿Qué hicimos hasta el momento?:**
