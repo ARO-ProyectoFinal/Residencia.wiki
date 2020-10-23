@@ -46,13 +46,13 @@ Sin inconvenientes.
 
 ## Reunión día Jueves 22/10/2020
 ### **¿Qué hicimos hasta el momento?:**
-
+Realizamos los métodos de update de Enfermero y los métodos buscar de Visita y Historia Clínica.
 
 ### **¿Qué planeamos hacer en los próximos días?:**
-
+Realizar los métodos update que faltan y comenzar con los delete
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes.
 
 # Revisión
 
