@@ -55,7 +55,7 @@ Realizar los métodos update que faltan y comenzar con los delete
 Sin inconvenientes.
 
 # Revisión
-
+Trabajamos con los métodos relacionados entre las entidades, mejorando el layout general y manteniendo consistencia en el código. Con el equipo estamos de acuerdo que debemos mejorar los tiempos que le dedicamos al proyecto, pero esto es una mejora constante y propia de cada uno.
 
 # Retrospectiva
 ###  Bien
