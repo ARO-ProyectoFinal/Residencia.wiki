@@ -60,8 +60,14 @@ Sin inconvenientes.
 # Retrospectiva
 ###  Bien
 
+* Cumplir con lo scrum diarios.
+* Se trabajo muy bien en el desarrollo del código en conjunto.
 
 ### Mejorable
 
+* Mejorar la estructura del proyecto.
 
 ### Mejoras Concretas
+
+* Crear un repositorio con un proyecto en Ionic.
+* Investigar sobre Ionic.
