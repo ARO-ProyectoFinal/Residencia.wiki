@@ -17,13 +17,13 @@ Scrums diarios: martes y jueves 18 Hs, con una duración máxima de 30 min.
 
 ## Reunión día Martes 27/10/2020
 ### **¿Qué hicimos hasta el momento?:**
-
+Se trabajó en el layout paciente y en el update de Visita Médica.
 
 ### **¿Qué planeamos hacer en los próximos días?:**
-
+Investigar e implementar los delete. Investigar sobre reportes en pdf. 
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes
 
 ## Reunión día Jueves 29/10/2020
 ### **¿Qué hicimos hasta el momento?:**
