@@ -27,13 +27,14 @@ Sin inconvenientes
 
 ## Reunión día Jueves 29/10/2020
 ### **¿Qué hicimos hasta el momento?:**
-
+Se crea el enum EstadoPaciente para manejar el alta y baja del paciente.
+Se modifica el layout Paciente para que se muestre el estado del mismo.
 
 ### **¿Qué planeamos hacer en los próximos días?:**
-
+Dar de baja a los familiares y historia clínica de los pacientes dados de baja.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes.
 
 ## Reunión día Martes 03/11/2020
 ### **¿Qué hicimos hasta el momento?:**
