@@ -6,7 +6,7 @@ Fin del sprint: 20/11/2020
 
 Scrums diarios: martes y jueves 18 Hs, con una duración máxima de 30 min.
 
-# Milestone (Sprint N°11): 
+# Milestone (Sprint N°12): 
 * Issue #13 Generar listado en pdf.
 * Issue #16 Layout General.
 
