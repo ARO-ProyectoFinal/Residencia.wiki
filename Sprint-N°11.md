@@ -38,32 +38,39 @@ Sin inconvenientes.
 
 ## Reunión día Martes 03/11/2020
 ### **¿Qué hicimos hasta el momento?:**
-
+No pudimos continuar con este scrum diario porque teníamos que rendir diferentes parciales.
 
 ### **¿Qué planeamos hacer en los próximos días?:**
-
+Seguir con diferentes aspectos del reporte de pdf.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Falta de tiempo.
 
 ## Reunión día Jueves 05/11/2020
 ### **¿Qué hicimos hasta el momento?:**
-
+Investigar sobre la generación de reportes.
 
 ### **¿Qué planeamos hacer en los próximos días?:**
-
+Proponer realizar los reportes para el próximo sprint.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes.
 
 # Revisión
+Se trabajo con los diferentes layout de las entidades de Paciente, se crea un método de alta y baja, y también se trabajo en la investigación sobre los reportes. Este Sprint se nos acorto debido a los diferentes parciales que debíamos rendir pero bien sabemos que en los próximos seguiremos trabajando constantemente.
 
+* Cumplir con lo scrum diarios.
 
 # Retrospectiva
 ###  Bien
 
+* Cumplir con lo scrum diarios.
+
 ### Mejorable
 
+* Mejorar la estructura del proyecto.
 
 ### Mejoras Concretas
 
+* Dedicarle mas tiempo al proyecto.
+* Investigar sobre Ionic.
