@@ -59,7 +59,6 @@ Sin inconvenientes.
 # Revisión
 Se trabajo con los diferentes layout de las entidades de Paciente, se crea un método de alta y baja, y también se trabajo en la investigación sobre los reportes. Este Sprint se nos acorto debido a los diferentes parciales que debíamos rendir pero bien sabemos que en los próximos seguiremos trabajando constantemente.
 
-* Cumplir con lo scrum diarios.
 
 # Retrospectiva
 ###  Bien
