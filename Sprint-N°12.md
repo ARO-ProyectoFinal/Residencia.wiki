@@ -1,0 +1,71 @@
+Reunión de planificación para el día lunes 09/11/2020, 18:00 hs
+
+Inicio del sprint: 09/11/2020
+
+Fin del sprint: 20/11/2020
+
+Scrums diarios: martes y jueves 18 Hs, con una duración máxima de 30 min.
+
+# Milestone (Sprint N°11): 
+* Issue #13 Generar listado en pdf.
+* Issue #16 Layout General.
+
+
+# Scrums diarios
+* Martes y Jueves
+
+## Reunión día Martes 10/10/2020
+### **¿Qué hicimos hasta el momento?:**
+
+
+### **¿Qué planeamos hacer en los próximos días?:**
+
+
+### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
+
+
+## Reunión día Jueves 12/10/2020
+### **¿Qué hicimos hasta el momento?:**
+
+
+### **¿Qué planeamos hacer en los próximos días?:**
+
+
+### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
+
+
+## Reunión día Martes 17/11/2020
+### **¿Qué hicimos hasta el momento?:**
+
+
+### **¿Qué planeamos hacer en los próximos días?:**
+
+
+### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
+
+
+## Reunión día Jueves 19/11/2020
+### **¿Qué hicimos hasta el momento?:**
+
+
+### **¿Qué planeamos hacer en los próximos días?:**
+
+
+### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
+
+
+# Revisión
+
+
+
+# Retrospectiva
+###  Bien
+
+
+
+### Mejorable
+
+
+
+### Mejoras Concretas
+
