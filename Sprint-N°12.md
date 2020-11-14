@@ -28,13 +28,13 @@ Sin inconvenientes.
 
 ## Reunión día Jueves 12/11/2020
 ### **¿Qué hicimos hasta el momento?:**
-
+Creamos una clase para ejecutar los reportes en PDF. Se realizó el reporte de pacientes
 
 ### **¿Qué planeamos hacer en los próximos días?:**
-
+Continuar con los reportes faltantes
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes
 
 ## Reunión día Martes 17/11/2020
 ### **¿Qué hicimos hasta el momento?:**
