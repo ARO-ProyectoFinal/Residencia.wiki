@@ -38,36 +38,39 @@ Sin inconvenientes
 
 ## Reunión día Martes 17/11/2020
 ### **¿Qué hicimos hasta el momento?:**
-
+Se realizaron los reportes faltantes
+Se investigo sobre la implementación de Apache Shiro.
 
 ### **¿Qué planeamos hacer en los próximos días?:**
-
+Finalizar con la implementación de Apache Shiro.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes
 
 ## Reunión día Jueves 19/11/2020
 ### **¿Qué hicimos hasta el momento?:**
-
+Mejoramos la apariencia del sistema agregando iconos
+Se agregó la entidad Planilla de Enfermeros para control diario de los Pacientes
 
 ### **¿Qué planeamos hacer en los próximos días?:**
-
+Continuar investigando Apache Shiro
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes
 
 # Revisión
-
+Se trabajó con la implementación de los reportes, se realizó una clase EjecutarReporte para realizar la conexión entre la base de datos y el sistema. El equipo se dividió las tareas de investigación e implementación de JasperReport y de Apache Shiro, esto ultimo todavía no se implementó por falta de tiempo. 
 
 
 # Retrospectiva
 ###  Bien
-
+* Cumplir con lo scrum diarios.
 
 
 ### Mejorable
-
+* Mejorar la estructura del proyecto.
 
 
 ### Mejoras Concretas
+* Investigar sobre Ionic.
 
