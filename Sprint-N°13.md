@@ -9,6 +9,7 @@ Scrums diarios: martes y jueves 18 Hs, con una duración máxima de 30 min.
 # Milestone (Sprint N°13): 
 * Issue #13 Generar listado en pdf.
 * Issue #14 Acceso al sistema.
+* Issue #20 Mejora estética.
 
 
 # Scrums diarios
