@@ -30,7 +30,6 @@ Scrums diarios: martes y jueves 18 Hs, con una duración máxima de 30 min.
 
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-Sin inconvenientes
 
 ## Reunión día Martes 01/12/2020
 ### **¿Qué hicimos hasta el momento?:**
