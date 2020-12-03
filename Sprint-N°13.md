@@ -28,7 +28,7 @@ Sin inconvenientes
 
 ## Reunión día Jueves 26/11/2020
 ### **¿Qué hicimos hasta el momento?:**
-Se continua trabajando en las mejoras esteticas del sistema en el navegador
+Se continua trabajando en las mejoras estéticas del sistema en el navegador
 
 ### **¿Qué planeamos hacer en los próximos días?:**
 Agregar en el reporte de Datos familiares el paciente al cual está relacionado un familiar
@@ -38,22 +38,23 @@ Sin inconvenientes
 
 ## Reunión día Martes 01/12/2020
 ### **¿Qué hicimos hasta el momento?:**
-
+Se trabajo en las validaciones de mail.
 
 ### **¿Qué planeamos hacer en los próximos días?:**
-
+Agregar iconos a las clases faltantes y revisar los campos obligatorios.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes
 
 ## Reunión día Jueves 03/12/2020
 ### **¿Qué hicimos hasta el momento?:**
-
+Se agrego los iconos faltantes a las clases y se modificaron algunos campos obligatorios.
 
 ### **¿Qué planeamos hacer en los próximos días?:**
-
+Trabajar en la baja de enfermeros
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
+Sin inconvenientes
 
 # Revisión
 
