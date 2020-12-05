@@ -61,10 +61,13 @@ Sin inconvenientes
 
 
 # Retrospectiva
+El lunes 30/11 realizamos la presentación del sistema. La devolución fue muy buena, Emiliano nos indicó las cosas que nos faltan y en las que debemos mejorar. El equipo decidió trabajar un sprint mas en las tareas faltantes. Para comienzos del año 2021 trabajaremos en la parte mobile. Excelente desempeño como equipo y muy buena colaboración con otros equipos de desarrollo.
 ###  Bien
-
+* Scrum diarios.
+* Comunicación permanente.
 
 ### Mejorable
-
+* Finalizar con el sistema durante diciembre
 
 ### Mejoras Concretas
+* Mejorar el diseño de los reportes
