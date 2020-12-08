@@ -1,4 +1,4 @@
-Reunión de planificación para el día lunes 09/11/2020, 18:00 hs
+Reunión de planificación para el día lunes 07/12/2020, 18:00 hs
 
 Inicio del sprint: 07/12/2020
 
