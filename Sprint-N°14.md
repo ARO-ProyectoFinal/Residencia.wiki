@@ -16,13 +16,13 @@ Scrums diarios: martes y jueves 18 Hs, con una duración máxima de 30 min.
 
 ## Reunión día Martes 08/12/2020
 ### **¿Qué hicimos hasta el momento?:**
-
+Cancelamos el scrum por tener que estudiar para un final.
 
 ### **¿Qué planeamos hacer en los próximos días?:**
-
+Seguir con el acceso al sistema.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Falta de tiempo.
 
 ## Reunión día Jueves 10/12/2020
 ### **¿Qué hicimos hasta el momento?:**
