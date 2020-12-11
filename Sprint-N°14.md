@@ -26,13 +26,14 @@ Falta de tiempo.
 
 ## Reunión día Jueves 10/12/2020
 ### **¿Qué hicimos hasta el momento?:**
-
+Se investigo sobre el acceso al sistema.
+Se modificaron campos obligatorios.
 
 ### **¿Qué planeamos hacer en los próximos días?:**
-
+Aplicar lo investigado sobre acceso al sistema.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes.
 
 ## Reunión día Martes 15/12/2020
 ### **¿Qué hicimos hasta el momento?:**
