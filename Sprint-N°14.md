@@ -6,45 +6,62 @@ Fin del sprint: 15/01/2021
 
 Scrums diarios: martes y jueves 18 Hs, con una duración máxima de 30 min.
 
-Milestone (Sprint N°14):
+# Milestone (Sprint N°14):
 
-Issue #14 Acceso al sistema.
+* Issue #14 Acceso al sistema.
 
-Scrums diarios
-Martes y Jueves
-Reunión día Martes 05/01/2021
-¿Qué hicimos hasta el momento?:
+# Scrums diarios
+* Martes y Jueves
 
-¿Qué planeamos hacer en los próximos días?:
+## Reunión día Martes 05/01/2021
+### **¿Qué hicimos hasta el momento?:**
 
-¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
 
-Reunión día Jueves 07/01/2021
-¿Qué hicimos hasta el momento?:
+### **¿Qué planeamos hacer en los próximos días?:**
 
-¿Qué planeamos hacer en los próximos días?:
 
-¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
+### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
 
-Reunión día Martes 12/01/2021
-¿Qué hicimos hasta el momento?:
 
-¿Qué planeamos hacer en los próximos días?:
+## Reunión día Jueves 07/01/2021
+### **¿Qué hicimos hasta el momento?:**
 
-¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
 
-Reunión día Jueves 14/02/2021
-¿Qué hicimos hasta el momento?:
+### **¿Qué planeamos hacer en los próximos días?:**
 
-¿Qué planeamos hacer en los próximos días?:
 
-¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:
+### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
 
-Revisión
 
-Retrospectiva
-Bien
+## Reunión día Martes 12/01/2021
+### **¿Qué hicimos hasta el momento?:**
 
-Mejorable
+### **¿Qué planeamos hacer en los próximos días?:**
 
-Mejoras Concretas
+
+### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
+
+
+## Reunión día Jueves 14/01/2021
+### **¿Qué hicimos hasta el momento?:**
+
+
+### **¿Qué planeamos hacer en los próximos días?:**
+
+
+### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
+
+
+# Revisión
+
+
+# Retrospectiva
+
+###  Bien
+
+
+### Mejorable
+
+
+### Mejoras Concretas
+
