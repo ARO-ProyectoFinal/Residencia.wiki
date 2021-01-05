@@ -8,6 +8,7 @@ Scrums diarios: martes y jueves 18 Hs, con una duración máxima de 30 min.
 
 # Milestone (Sprint N°14):
 
+* Issue #13 Generar listado pdf.
 * Issue #14 Acceso al sistema.
 
 # Scrums diarios
@@ -15,13 +16,13 @@ Scrums diarios: martes y jueves 18 Hs, con una duración máxima de 30 min.
 
 ## Reunión día Martes 05/01/2021
 ### **¿Qué hicimos hasta el momento?:**
-
+Se mejora la apariencia del reporte Listado De Pacientes.
 
 ### **¿Qué planeamos hacer en los próximos días?:**
-
+Mejorar los demás Reportes.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes.
 
 ## Reunión día Jueves 07/01/2021
 ### **¿Qué hicimos hasta el momento?:**
