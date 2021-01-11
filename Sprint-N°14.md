@@ -26,13 +26,13 @@ Sin inconvenientes.
 
 ## Reunión día Jueves 07/01/2021
 ### **¿Qué hicimos hasta el momento?:**
-
+Se terminó con el diseño de los reportes.
 
 ### **¿Qué planeamos hacer en los próximos días?:**
-
+Implementar apache shiro.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes. 
 
 ## Reunión día Martes 12/01/2021
 ### **¿Qué hicimos hasta el momento?:**
