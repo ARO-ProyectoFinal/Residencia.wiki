@@ -36,12 +36,13 @@ Sin inconvenientes.
 
 ## Reunión día Martes 12/01/2021
 ### **¿Qué hicimos hasta el momento?:**
+Se comenzó con la aplicación móvil.
 
 ### **¿Qué planeamos hacer en los próximos días?:**
-
+Seguir trabajando en el login de la aplicación.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes.
 
 ## Reunión día Jueves 14/01/2021
 ### **¿Qué hicimos hasta el momento?:**
