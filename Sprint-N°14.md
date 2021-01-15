@@ -46,24 +46,25 @@ Sin inconvenientes.
 
 ## Reunión día Jueves 14/01/2021
 ### **¿Qué hicimos hasta el momento?:**
-
+Se termino el login de la aplicación móvil.
 
 ### **¿Qué planeamos hacer en los próximos días?:**
-
+Seguir con los registros de la aplicación.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes.
 
 # Revisión
-
+Se trabajó con la creación de la App Móvil con la herramienta de Ionic y Android Studio. Finalizamos el diseño de los Reportes PDF. También se implemento las Unique Keys para las diferentes entidades del proyecto. Mejoramos los métodos de búsqueda y mejoras estéticas agregando iconos.  
 
 # Retrospectiva
 
 ###  Bien
-
+* Scrum diarios.
+* Comunicación permanente.
 
 ### Mejorable
-
+* Organización en trabajo simultaneo.
 
 ### Mejoras Concretas
-
+* Visual de la Web y App
