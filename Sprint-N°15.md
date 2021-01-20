@@ -44,7 +44,7 @@ Sin inconvenientes.
 
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-Sin inconvenientes.
+
 
 ## Reunión día Jueves 28/01/2021
 ### **¿Qué hicimos hasta el momento?:**
