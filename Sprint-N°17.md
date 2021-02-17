@@ -16,13 +16,13 @@ Scrums diarios: martes y jueves 18 Hs, con una duración máxima de 30 min.
 
 ## Reunión día Martes 16/02/2021
 ### **¿Qué hicimos hasta el momento?:**
-
+Se trabajó en la configuración de la App con la base de datos.
 
 ### **¿Qué planeamos hacer en los próximos días?:**
-
+Se planea terminar con la distintas configuraciones y llamadas a la base de datos.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes.
 
 ## Reunión día Jueves 18/02/2021
 ### **¿Qué hicimos hasta el momento?:**
