@@ -56,7 +56,7 @@ Trabajar en las diferentes conexiones de la App mobile.
 Sin inconvenientes.
 
 # Revisión
-
+Se continuo trabajando en diferentes aspectos de la App mobil, ya sea tanto de las vistas como de las conexiones con la base de datos.
 
 # Retrospectiva
 
