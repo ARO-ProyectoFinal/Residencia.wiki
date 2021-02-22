@@ -26,13 +26,13 @@ Sin inconvenientes.
 
 ## Reunión día Jueves 18/02/2021
 ### **¿Qué hicimos hasta el momento?:**
-
+Se implementó Apache shiro en el sistema
 
 ### **¿Qué planeamos hacer en los próximos días?:**
-
+Trabajar con las llamada a la base de datos
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Sin inconvenientes.
 
 ## Reunión día Martes 23/02/2021
 ### **¿Qué hicimos hasta el momento?:**
