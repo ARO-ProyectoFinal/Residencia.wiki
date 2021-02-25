@@ -36,13 +36,13 @@ Sin inconvenientes.
 
 ## Reunión día Martes 23/02/2021
 ### **¿Qué hicimos hasta el momento?:**
-
+Se trabajó en los componentes faltantes de la app mobile
 
 ### **¿Qué planeamos hacer en los próximos días?:**
-
+Continuar con el desarrollo de la app mobile
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Son inconvenientes
 
 ## Reunión día Jueves 25/02/2021
 ### **¿Qué hicimos hasta el momento?:**
