@@ -46,23 +46,25 @@ Son inconvenientes
 
 ## Reunión día Jueves 25/02/2021
 ### **¿Qué hicimos hasta el momento?:**
-
+Se desarrollo algunos aspectos estéticos de la app mobile.
 
 ### **¿Qué planeamos hacer en los próximos días?:**
-
+Utilizar Heroku para alojar la Web.
 
 ### **¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:**
-
+Son inconvenientes
 
 # Revisión
-
+Se trabajo con la implementación de Apache Shiro para la App Mobile. También se continuo mejorando las vistas de la misma y configuraciones con respecto a la base de datos.
 
 # Retrospectiva
 
 ###  Bien
-
+* Scrum diarios.
+* Comunicación permanente.
 
 ### Mejorable
-
+* Visual de la Web y App.
 
 ### Mejoras Concretas
+* Método de crear Planilla.
