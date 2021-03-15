@@ -59,9 +59,11 @@ Se trabajo alojando tanto la Web como la App Mobile en diferentes servicios como
 # Retrospectiva
 
 ###  Bien
-
+* Scrum diarios.
+* Comunicación permanente.
 
 ### Mejorable
-
+* Implementar Android Studio.
 
 ### Mejoras Concretas
+* Dejar en funcionamiento el Apk de la App Mobile.
